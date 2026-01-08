@@ -1,80 +1,83 @@
-<h1 align="center">React Native for Babies 👶</h1>
+<h1 align="center">Master To-Do 🗂️</h1>
 
-![Demo App](/assets/images/screenshot-for-readme.png)
-
-Welcome to the **React Native To‑Do App Tutorial**!  
-In this one‑stop tutorial you’ll build a fully functional **real‑time to‑do application** that runs on **iOS, Android, and the web**—all with **React Native + Expo**, and **Convex**.
-
----
-
-## 🎯 What You'll Build
-
-This isn’t just a UI prototype—this is a **real, full‑stack, real‑time to‑do app**.
-
-✅ Works on **physical devices & simulators** (Android / iOS)  
-✅ Everything updates **instantly** across users (create, complete, delete)  
-✅ No native Swift / Kotlin required—just JavaScript & React Native  
-✅ From ZERO → to HERO in **one video**
+<p align="center">
+A modern, full-stack, real-time to-do application built with <b>React Native</b>, <b>Expo</b>, and <b>Convex</b>.
+</p>
 
 ---
 
-## 🧑‍🍳 App Features Overview
+## 🚀 Project Overview
 
-- 📝 **Todos Tab**
+**Master To-Do** is a cross-platform productivity application that works seamlessly on **Android, iOS, and the web**.  
+It demonstrates how to build a **real-time, full-stack mobile application** using modern React Native tooling—without writing any native Swift or Kotlin code.
 
-  - ➕ Add new tasks
-  - ✅ Mark as completed / uncompleted
-  - 📝 Edit existing tasks
-  - 🗑️ Delete tasks
-  - 📊 Live **progress bar** at the top
-
-- ⚙️ **Settings Tab**
-
-  - 📈 View task stats (total, completed, remaining)
-  - 🌙 Toggle **Dark Mode** (actually works!)
-  - 🔔 Notification toggle (UI only)
-  - 🔄 Auto-sync toggle (UI only)
-  - 🚨 **Danger Zone** to delete everything
-
-- 🔄 **Real-Time Sync**
-  - All updates reflect **instantly** across devices
-  - Powered by **Convex** database
+All task updates are synced instantly across devices using a real-time backend.
 
 ---
 
-## 🧠 What You’ll Learn
+## ✨ Key Features
 
-- 🏗️ Build a mobile app using **React Native + Expo**
-- 🧭 Use both **tab** and **stack** navigation (React Navigation)
-- 🧱 Master core components: `View`, `Text`, `FlatList`, `ScrollView`, `TouchableOpacity`, `Switch`
-- 🌈 Style with gradients, modals, alerts, and themes
-- ⚡ Connect to a real‑time backend with **Convex**
-- 🌓 Implement **Dark Mode** and local state toggles
-- 🧹 Handle deletion, editing, and real-time sync
-- 📱 Run apps on **iOS, Android**, or the **web**—no Mac needed!
+### 📝 Task Management
+- Create new tasks instantly
+- Edit existing tasks
+- Mark tasks as completed or active
+- Delete individual tasks
+- Clear all tasks from the system
+
+### 🔄 Real-Time Sync
+- Changes reflect instantly across devices
+- No manual refresh required
+- Powered by **Convex real-time database**
+
+### 🎨 User Experience
+- Clean, modern UI
+- Gradient-based design
+- Fully responsive layout
+- Smooth animations and transitions
+
+### 🌙 Preferences & Settings
+- Dark mode toggle
+- Task statistics (total, completed, remaining)
+- UI toggles for notifications and sync behavior
+- Dedicated “Danger Zone” for destructive actions
 
 ---
 
-## 📁 .env Setup
+## 🧠 Technical Highlights
 
-Create a `.env` file in the project root:
+- **Frontend**
+  - React Native
+  - Expo Router (file-based routing)
+  - React Navigation (tabs & layouts)
+  - TypeScript
+  - Linear gradients & custom themes
 
-```env
-CONVEX_DEPLOYMENT=<get_it_from_convex>
-EXPO_PUBLIC_CONVEX_URL=<get_it_from_convex>
-```
+- **Backend**
+  - Convex (serverless real-time database)
+  - Type-safe queries and mutations
+  - Automatic API generation
 
-## Run the app
+- **Platforms**
+  - Android
+  - iOS
+  - Web
 
-```bash
-npm install
-npx expo
-```
+---
 
-## Run the Convex db
+## 📂 Project Structure
 
-- Open a seperate terminal and run;
+```text
+app/
+ ├─ index.tsx
+ ├─ _layout.tsx
+ └─ (tabs)/
+     ├─ index.tsx
+     └─ settings.tsx
 
-```bash
-npx convex dev
-```
+convex/
+ ├─ todos.ts
+ └─ _generated/
+
+assets/
+components/
+hooks/
